@@ -1,0 +1,163 @@
+@import url('./project_details_base.css');
+
+/* Project-specific hero background */
+.project-hero {
+	background: linear-gradient(135deg, rgba(0, 20, 5, 0.85) 0%, rgba(0, 0, 0, 0.95) 100%),
+				url(../../ui/images/screenproject_epil.png);
+	background-size: cover;
+	background-position: center;
+}
+
+.hero-content .hero-subtitle {
+	color: #fff;
+	font-size: 1.2rem;
+	margin: -1rem 0 2rem;
+}
+
+/* Chiffres clés */
+.stats-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.5rem;
+	margin-bottom: 3rem;
+}
+
+.stat-item {
+	background: rgba(0, 255, 65, 0.05);
+	border: 2px solid rgba(0, 255, 65, 0.2);
+	border-radius: 12px;
+	padding: 1.5rem 1rem;
+	text-align: center;
+	transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+	background: rgba(0, 255, 65, 0.1);
+	border-color: #00ff41;
+	transform: translateY(-5px);
+}
+
+.stat-value {
+	display: block;
+	color: #00ff41;
+	font-size: 2.5rem;
+	font-weight: 700;
+	text-shadow: 0 0 10px rgba(0, 255, 65, 0.4);
+}
+
+.project-section .stat-label {
+	color: #fff;
+	font-size: 1rem;
+	margin: 0.5rem 0 0;
+	text-align: center;
+}
+
+.project-section .mission-intro {
+	max-width: 1000px;
+	margin: -1rem auto 2.5rem;
+	text-align: center;
+}
+
+/* Stack technique : 3 colonnes, logos centrés */
+.tech-grid {
+	grid-template-columns: repeat(3, 1fr);
+}
+
+.tech-item {
+	justify-content: space-between;
+	padding: 1.5rem 0.5rem;
+}
+
+.tech-item p {
+	text-align: center;
+	letter-spacing: 0.5px;
+	white-space: nowrap;
+}
+
+.tech-icon {
+	width: 100%;
+	height: 80px;
+}
+
+/* Exemple de nom de fichier avant / après */
+.filename-section {
+	margin-top: 3rem;
+}
+
+.project-section .filename-intro {
+	text-align: center;
+}
+
+.filename-compare {
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+	gap: 1.5rem;
+}
+
+.filename-compare div {
+	display: flex;
+	flex-direction: column;
+	gap: 0.4rem;
+}
+
+.filename-compare div span {
+	color: #00ff41;
+	font-size: 0.9rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+.filename-compare code {
+	background: #0c0c0c;
+	border: 1px solid rgba(0, 255, 65, 0.3);
+	border-radius: 6px;
+	padding: 0.6rem 1rem;
+	color: #e6e6e6;
+	font-family: Consolas, 'Cascadia Mono', 'Courier New', monospace;
+	font-size: 0.95rem;
+}
+
+.filename-arrow {
+	color: #00ff41;
+	font-size: 2rem;
+	padding-bottom: 0.3rem;
+}
+
+.project-section .screenshot-caption {
+	color: #aaa;
+	font-size: 0.95rem;
+	text-align: center;
+	margin-top: 1rem;
+}
+
+@media (max-width: 1200px) {
+	.filename-compare {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.filename-arrow {
+		transform: rotate(90deg);
+		padding: 0;
+	}
+}
+
+@media (max-width: 768px) {
+	.stats-grid {
+		gap: 0.8rem;
+	}
+
+	.stat-value {
+		font-size: 2rem;
+	}
+
+	.tech-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.filename-compare code {
+		font-size: 0.8rem;
+	}
+}
