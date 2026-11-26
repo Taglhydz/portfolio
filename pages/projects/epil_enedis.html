@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="E-pil – Migration de CodeIgniter 3 vers CodeIgniter 4 d'une application interne d'Enedis, réalisée pendant mon stage de 2e année. Projet de Tom Vaillant.">
+		<title>E-pil (Enedis) - Portfolio</title>
+		<link rel="icon" type="image/svg+xml" href="../../ui/images/favicon.svg">
+		<link rel="stylesheet" type="text/css" href="../../styles/projects/epil_enedis_style.css">
+	</head>
+	<body>
+		<header>
+			<a href="../../index.html" class="nav-link">
+				<h2>Accueil</h2>
+			</a>
+			<a href="../projects.html" class="nav-link">
+				<h1 class="page-title">Projets</h1>
+			</a>
+		</header>
+		<main>
+			<section class="project-hero">
+				<div class="hero-content">
+					<h2>E-pil - stage chez Enedis</h2>
+					<p class="hero-subtitle">Migration CodeIgniter 3 → CodeIgniter 4 d'une application métier</p>
+					<div class="project-links">
+						<a href="#migration" class="btn-primary">Migration CI4</a>
+						<a href="#regroupement-bo" class="btn-primary">Regroupement des BO</a>
+					</div>
+				</div>
+			</section>
+
+			<section class="project-section about-screenshot-section">
+				<div class="section-content">
+					<div class="about-screenshot-grid">
+						<div class="screenshot-container">
+							<img src="../../ui/images/screenproject_epil.png" alt="Capture d'écran de la page d'accueil de l'application E-pil">
+						</div>
+						<div class="about-text">
+							<p>Pour mon stage de 2e année au CESI, j'ai passé 4 mois au service Gestion et Finance de la Direction régionale Normandie d'Enedis, à Caen.</p>
+							<p>J'ai travaillé sur E-pil, une application web interne qui sert au suivi des activités opérationnelles (astreintes, maintenance, hypervision...). Ma mission principale était de faire passer tout le backend de CodeIgniter 3 à CodeIgniter 4, et de le rendre compatible avec PHP 8.3.</p>
+							<p>J'étais seul sur la partie backend, un autre développeur s'est occupé de passer le frontend sur Bootstrap 5.</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="project-section tech-info-section">
+				<div class="section-content">
+					<h3>Technologies & Informations</h3>
+					<div class="tech-info-container">
+						<div class="tech-column">
+							<h4>Stack technique</h4>
+							<div class="tech-grid">
+								<div class="tech-item">
+									<p>Langage</p>
+									<img class="tech-icon" src="../../ui/images/icon_php.png" alt="PHP">
+								</div>
+								<div class="tech-item">
+									<p>Framework</p>
+									<img class="tech-icon" src="../../ui/images/icon_codeigniter.png" alt="CodeIgniter">
+								</div>
+								<div class="tech-item">
+									<p>Frontend</p>
+									<img class="tech-icon" src="../../ui/images/icon_bootstrap.png" alt="Bootstrap">
+								</div>
+								<div class="tech-item">
+									<p>Base de données</p>
+									<img class="tech-icon" src="../../ui/images/icon_mysql.png" alt="MySQL">
+								</div>
+								<div class="tech-item">
+									<p>Versionnage</p>
+									<img class="tech-icon" src="../../ui/images/icon_gitlab.png" alt="GitLab">
+								</div>
+								<div class="tech-item">
+									<p>Maquette</p>
+									<img class="tech-icon" src="../../ui/images/icon_figma.png" alt="Figma">
+								</div>
+							</div>
+						</div>
+						<div class="info-column">
+							<h4>Détails du projet</h4>
+							<div class="info-grid">
+								<div class="info-item">
+									<h4>Période</h4>
+									<p>30 mars - 31 juillet 2026</p>
+								</div>
+								<div class="info-item">
+									<h4>Statut</h4>
+									<p>Terminé</p>
+								</div>
+								<div class="info-item">
+									<h4>Type</h4>
+									<p>Stage de 2e année</p>
+								</div>
+								<div class="info-item">
+									<h4>Durée</h4>
+									<p>4 mois</p>
+								</div>
+								<div class="info-item">
+									<h4>Entreprise</h4>
+									<p>Enedis - DR Normandie</p>
+								</div>
+								<div class="info-item">
+									<h4>Outils</h4>
+									<p>PowerShell, XAMPP, VS Code</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="project-section features-section" id="migration">
+				<div class="section-content">
+					<h3>Migration vers CodeIgniter 4</h3>
+					<p class="mission-intro">Entre CodeIgniter 3 et 4, beaucoup de choses changent : les conventions de nommage, les routes, la configuration, les modèles... Il fallait tout adapter sans casser le fonctionnement de l'application, qui est utilisée tous les jours.</p>
+					<div class="stats-grid">
+						<div class="stat-item">
+							<span class="stat-value">130</span>
+							<p class="stat-label">contrôleurs</p>
+						</div>
+						<div class="stat-item">
+							<span class="stat-value">~90</span>
+							<p class="stat-label">modèles</p>
+						</div>
+						<div class="stat-item">
+							<span class="stat-value">150+</span>
+							<p class="stat-label">vues</p>
+						</div>
+					</div>
+					<div class="features-list">
+						<div class="feature-item">
+							<div>
+								<h4>Scripts d'automatisation</h4>
+								<p>Des scripts PowerShell pour renommer les fichiers, convertir les routes et appliquer les corrections récurrentes, avec des logs et un fichier de correspondance pour les cas particuliers.</p>
+							</div>
+						</div>
+						<div class="feature-item">
+							<div>
+								<h4>Modèles et contrôleurs</h4>
+								<p>Adaptation de tous les modules (Administration, Outils, Hypervision, Maintenance et leur sous modules) et suppression de ceux qui n'étaient plus utilisés.</p>
+							</div>
+						</div>
+						<div class="feature-item">
+							<div>
+								<h4>Routes</h4>
+								<p>Réécriture complète du routage, puis mise à jour de tous les liens des vues et contrôleurs avec les routes nommées.</p>
+							</div>
+						</div>
+						<div class="feature-item">
+							<div>
+								<h4>Tests et correctifs</h4>
+								<p>Test de chaque module pour trouver les régressions : routes GET/POST, chemins d'assets, compatibilité jQuery 4 / DataTables...</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="project-section about-screenshot-section" id="regroupement-bo">
+				<div class="section-content">
+					<h3>Module de regroupement des BO</h3>
+					<div class="about-screenshot-grid">
+						<div>
+							<div class="screenshot-container">
+								<img src="../../ui/images/screenproject_epil_bo.png" alt="Page de gestion des regroupements de BO dans E-pil">
+							</div>
+							<p class="screenshot-caption">La page de gestion des regroupements de BO.</p>
+						</div>
+						<div class="about-text">
+							<p>En parallèle, j'ai développé une nouvelle fonctionnalité de A à Z. Les regroupements de BO (bases opérationnelles) utilisés pour générer les feuilles d'astreinte étaient écrits en dur dans le code : il fallait un développeur pour chaque changement.</p>
+							<p>Après le recueil des besoins, j'ai fait une maquette sur Figma, conçu le MLD, puis codé le modèle, le contrôleur et la vue. Les regroupements sont maintenant gérés depuis l'application, et on ne peut en choisir qu'un seul à la fois pour une feuille d'astreinte.</p>
+						</div>
+					</div>
+					<div class="filename-section">
+						<p class="filename-intro">Les PDF générés portent maintenant le nom du regroupement au lieu des codes des BO :</p>
+						<div class="filename-compare">
+							<div>
+								<span>Avant</span>
+								<code>Feuille_<wbr>Astreinte_<wbr>semaine-28_<wbr>29-001_<wbr>002_<wbr>1783600927.pdf</code>
+							</div>
+							<span class="filename-arrow" aria-hidden="true">→</span>
+							<div>
+								<span>Après</span>
+								<code>Feuille_<wbr>Astreinte_<wbr>semaine-28_<wbr>29-Caen_<wbr>Bayeux_<wbr>1783600927.pdf</code>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+		<footer></footer>
+		<script src="../../scripts/footer.js" defer></script>
+		<script src="../../scripts/antibot.js" defer></script>
+		<script src="../../scripts/projects_animations.js" defer></script>
+	</body>
+</html>
