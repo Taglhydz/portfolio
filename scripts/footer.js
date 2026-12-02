@@ -21,7 +21,7 @@
                     </a>
                 </div>
                 <div class="github">
-                    <a href="https://github.com/Taglhydz" target="_blank" rel="noopener noreferrer">
+                    <a href="https://github.com/Tolhaz" target="_blank" rel="noopener noreferrer">
                         <img src="${b}ui/images/icon_github.svg" alt="">
                         Github
                     </a>
